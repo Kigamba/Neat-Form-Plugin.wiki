@@ -11,7 +11,7 @@
 ## Quick Play of tutorial
 
 
-![Neat form plugin Demo Quick Play](https://github.com/Kigamba/Neat-Form-Plugin/blob/master/images/gifs/screenshows-gallery.gif)
+![Neat form plugin Demo Quick Play](https://github.com/Kigamba/Neat-Form-Plugin/blob/master/images/gifs/tutorial-screenshots-gallery.gif)
 
 
 ## Using auto-complete tutorial
@@ -52,7 +52,7 @@ Starting with an empty file in **assets/json** folder
 
 9. Add a comma & move to the next line. Press **Ctrl + Space** to view basic completion suggestions from the IDE. The following should be shown with the **fields** option
 
-    ![Missing Property Fields Suggestion](https://github.com/Kigamba/Neat-Form-Plugin/blob/master/images/wiki/add-missing-fields-property-fields-3png.png)
+    ![Missing Property Fields Suggestion](https://github.com/Kigamba/Neat-Form-Plugin/blob/master/images/wiki/add-missing-property-fields-3.png)
 
 10. Select the **fields** option by pressing the **Enter key**. You should have the following
 
