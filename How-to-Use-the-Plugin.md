@@ -8,13 +8,13 @@
 - **validation** -> This generates the validation JSON key-value where the value generated is an array with one JSON object having  condition & message properties
 - **subject** -> This generates the subjects key-value property
 
-## Quick Play of demo
+## Quick Play of tutorial
 
 
 ![Neat form plugin Demo Quick Play](https://github.com/Kigamba/Neat-Form-Plugin/blob/master/images/gifs/screenshows-gallery.gif)
 
 
-## Using auto-complete
+## Using auto-complete tutorial
 Starting with an empty file in **assets/json** folder
 
 1. Type **fo** and wait for the IDE to give you a suggestion. The suggestion shown should be form. Click enter and the following should be generated
