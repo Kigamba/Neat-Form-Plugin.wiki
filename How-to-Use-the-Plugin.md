@@ -8,6 +8,11 @@
 - **validation** -> This generates the validation JSON key-value where the value generated is an array with one JSON object having  condition & message properties
 - **subject** -> This generates the subjects key-value property
 
+## Quick Play of demo
+
+
+![Neat form plugin Demo Quick Play](https://github.com/Kigamba/Neat-Form-Plugin/blob/master/images/gifs/screenshows-gallery.gif)
+
 
 ## Using auto-complete
 Starting with an empty file in **assets/json** folder
